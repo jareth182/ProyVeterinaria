@@ -1,4 +1,14 @@
+@model List<FabioPeliculas.Models.Producto>
+
 @{
     ViewData["Title"] = "Productos";
 }
+
 <h1>Catálogo de Productos</h1>
+
+<ul>
+@foreach (var producto in Model)
+{
+    <li>@producto.Nombre - S/ @producto.Precio</li>
+}
+</ul>
