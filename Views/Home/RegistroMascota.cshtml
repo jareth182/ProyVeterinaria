@@ -1,16 +1,40 @@
+@model proyecto_veterinaria.Models.Mascota
+
 @{
     ViewData["Title"] = "Registro de Mascota";
 }
 
-<h2>Formulario de Registro de Mascota</h2>
-<p>Por favor, complete los datos de su mascota.</p>
+<div class="text-center">
+    <h2 class="display-4">Registro de Nueva Mascota 🐾</h2>
+    <p>Complete los datos para añadir un nuevo paciente.</p>
+</div>
 
-<form>
-    <label>Nombre de la mascota:</label><br>
-    <input type="text"><br>
-
-    <label>Especie:</label><br>
-    <input type="text"><br>
-
-    <button type="submit">Registrar</button>
-</form>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <form asp-action="RegistroMascota">
+            <div class="form-group mb-3">
+                <label asp-for="Nombre" class="form-label"></label>
+                <input asp-for="Nombre" class="form-control" />
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Especie" class="form-label"></label>
+                <input asp-for="Especie" class="form-control" />
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Raza" class="form-label"></label>
+                <input asp-for="Raza" class="form-control" />
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Edad" class="form-label"></label>
+                <input asp-for="Edad" type="number" class="form-control" />
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="NombreDueño" class="form-label">Dueño</label>
+                <input asp-for="NombreDueño" class="form-control" />
+            </div>
+            <div class="form-group text-center">
+                <button type="submit" class="btn btn-primary mt-3">Registrar Mascota</button>
+            </div>
+        </form>
+    </div>
+</div>
