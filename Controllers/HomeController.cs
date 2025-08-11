@@ -36,7 +36,14 @@ public class HomeController : Controller
 
     public IActionResult Productos()
     {
-        return View();
+        var listaProductos = new List<Producto>
+        {
+            new Producto { Id = 1, Nombre = "Collar Antipulgas Seresto", Descripcion = "Protección duradera por 8 meses.", Precio = 85.50m },
+            new Producto { Id = 2, Nombre = "Comida para Perro - Royal Canin", Descripcion = "Alimento balanceado para razas pequeñas.", Precio = 55.00m },
+            new Producto { Id = 3, Nombre = "Arena para Gato Tidy Cats", Descripcion = "Aglutinante y con control de olores.", Precio = 42.00m }
+        };
+
+        return View(listaProductos);
     }
 
 }
