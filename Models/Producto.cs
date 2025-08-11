@@ -1,4 +1,4 @@
-namespace proyecto_veterinaria.Models; 
+namespace Veterinaria.Models; 
 
 public class Producto
 {
