@@ -33,4 +33,10 @@ public class HomeController : Controller
     {
         return View();
     }   
+
+    public IActionResult Productos()
+    {
+        return View();
+    }
+
 }
