@@ -1,0 +1,27 @@
+@model List<Veterinaria.Models.Producto>
+
+@{
+    ViewData["Title"] = "Productos";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Catálogo de Productos 🦴</h1>
+    <p class="lead">Todo lo que tu mascota necesita.</p>
+</div>
+
+<div class="row mt-4">
+    @foreach (var producto in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">@producto.Nombre</h5>
+                    <p class="card-text">@producto.Descripcion</p>
+                </div>
+                <div class="card-footer">
+                    <strong class="text-success">Precio: S/ @producto.Precio</strong>
+                </div>
+            </div>
+        </div>
+    }
+</div>
