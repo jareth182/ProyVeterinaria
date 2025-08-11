@@ -1,8 +1,42 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Página de Inicio";
 }
 
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <h1 class="display-4">Sistema de Gestión Veterinaria 🏥</h1>
+    <p class="lead">Bienvenido. Selecciona una opción para comenzar.</p>
+</div>
+
+<div class="row mt-5 justify-content-center">
+
+    <div class="col-md-4">
+        <div class="card nav-card text-center">
+            <div class="card-body">
+                <h5 class="card-title">🐾 Registrar Mascota</h5>
+                <p class="card-text">Añade un nuevo paciente a la base de datos de la clínica.</p>
+                <a asp-controller="Home" asp-action="RegistroMascota" class="btn btn-primary">Ir al Formulario</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card nav-card text-center">
+            <div class="card-body">
+                <h5 class="card-title">🦴 Ver Productos</h5>
+                <p class="card-text">Consulta el catálogo de productos disponibles para mascotas.</p>
+                <a asp-controller="Home" asp-action="Productos" class="btn btn-primary">Ver Catálogo</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card nav-card text-center">
+            <div class="card-body">
+                <h5 class="card-title">🗓️ Gestionar Citas</h5>
+                <p class="card-text">Agenda o revisa las próximas citas de los pacientes.</p>
+                <a href="#" class="btn btn-secondary disabled">Próximamente</a>
+            </div>
+        </div>
+    </div>
+
 </div>
